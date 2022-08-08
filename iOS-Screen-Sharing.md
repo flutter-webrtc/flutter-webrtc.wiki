@@ -9,7 +9,7 @@ iOS supports two broadcasting modes:
 
 Screen sharing is started by calling `navigator.mediaDevices.getDisplayMedia(Map<String, dynamic> constraints)`. By default, in-app screen recording is used. No extra setup is needed for in-app screen recording. 
 
-Broadcast extension screen recording can be accessed by setting the `'deviceId'` key to `'broadcast'` in `constraints`. Broadcast Extension screen sharing requires extra setup in your iOS project.
+Broadcast extension screen recording can be accessed by setting the `'deviceId'` key to `'broadcast'` in `constraints`. Broadcast extension screen sharing requires extra setup in your iOS project.
 
 ### Broadcast Extension Quick Setup
 
